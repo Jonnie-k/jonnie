@@ -1,0 +1,2 @@
+# jonnie
+setting up Git
